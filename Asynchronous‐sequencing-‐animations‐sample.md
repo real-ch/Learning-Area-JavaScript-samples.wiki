@@ -1,0 +1,1 @@
+https://github.com/mdn/learning-area/tree/main/javascript/asynchronous/sequencing-animations/start
