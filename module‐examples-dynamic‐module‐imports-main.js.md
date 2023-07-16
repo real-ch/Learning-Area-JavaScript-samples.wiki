@@ -1,0 +1,1 @@
+https://github.com/mdn/js-examples/blob/main/module-examples/dynamic-module-imports/main.js
